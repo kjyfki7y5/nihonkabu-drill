@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from "react";
+import MaxPainCalculator from "./MaxPainCalculator";
 
 /* ════════════════════════════════════════
    日本株ドリル — Stock Trading Platform UI
